@@ -1,0 +1,53 @@
+@host = http://localhost:5058
+
+### Register
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{ "username": "tim", "password": "secret123" }
+
+### Login
+POST {{host}}/auth/login
+Content-Type: application/json
+
+{ "username": "tim", "password": "secret123" }
+
+### Create bot game (set token first)
+@token = PASTE_JWT_HERE
+POST {{host}}/game/create
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "mode": "bot" }
+
+### Place ships
+@gameId = PASTE_GAME_ID_HERE
+POST {{host}}/game/{{gameId}}/place-ships
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "ships": [
+    { "coordinate": "A1", "size": 4, "horizontal": true },
+    { "coordinate": "A6", "size": 3, "horizontal": true },
+    { "coordinate": "C1", "size": 3, "horizontal": true },
+    { "coordinate": "C5", "size": 2, "horizontal": true },
+    { "coordinate": "C8", "size": 2, "horizontal": true },
+    { "coordinate": "E1", "size": 2, "horizontal": true },
+    { "coordinate": "E4", "size": 1, "horizontal": true },
+    { "coordinate": "E6", "size": 1, "horizontal": true },
+    { "coordinate": "E8", "size": 1, "horizontal": true },
+    { "coordinate": "G1", "size": 1, "horizontal": true }
+  ]
+}
+
+### Shoot
+POST {{host}}/game/{{gameId}}/shoot
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "coordinate": "B4" }
+
+### Board
+GET {{host}}/game/{{gameId}}/board
+Authorization: Bearer {{token}}

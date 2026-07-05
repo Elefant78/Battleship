@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Battleship.Api", "Battleship.Api\Battleship.Api.csproj", "{C65DD6D3-7423-490B-ABAD-D9A165BE9F46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Battleship.Tests", "Battleship.Tests\Battleship.Tests.csproj", "{C6C9E62D-CB23-486F-B618-0771FF8201BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C65DD6D3-7423-490B-ABAD-D9A165BE9F46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C65DD6D3-7423-490B-ABAD-D9A165BE9F46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C65DD6D3-7423-490B-ABAD-D9A165BE9F46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C65DD6D3-7423-490B-ABAD-D9A165BE9F46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6C9E62D-CB23-486F-B618-0771FF8201BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6C9E62D-CB23-486F-B618-0771FF8201BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6C9E62D-CB23-486F-B618-0771FF8201BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6C9E62D-CB23-486F-B618-0771FF8201BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
